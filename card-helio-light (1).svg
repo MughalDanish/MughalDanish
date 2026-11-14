@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 234" width="880" height="234" role="img" aria-labelledby="t d">
+  <title id="t">Helio</title>
+  <desc id="d">Helio, a multi-tenant customer support platform in production. 220+ REST endpoints, four live games, about 39 percent below the pricing of the vendor it replaced. NestJS, Next.js, PostgreSQL, Redis, BullMQ, Docker.</desc>
+  <defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#d0d7de" opacity="0.5"/></pattern></defs>
+  <rect x="0.5" y="0.5" width="879" height="233" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+  <rect x="0.5" y="0.5" width="879" height="233" rx="14" fill="url(#dots)"/>
+  <text x="32" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="650" letter-spacing="-0.4" fill="#1f2328">Helio</text>
+  <rect x="689" y="36" width="159" height="26" rx="13" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="768.5" y="53.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#59636e">Live in production</text>
+  <text x="32" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#59636e">Multi-tenant support product I built and own, replacing Helpshift across four live games.</text>
+  <rect x="32.0" y="112" width="261.3333333333333" height="62" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="48.0" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="650" letter-spacing="-0.3" fill="#1f2328">220+</text>
+  <text x="48.0" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#59636e">REST API endpoints</text>
+  <rect x="309.3333333333333" y="112" width="261.3333333333333" height="62" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="325.3333333333333" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="650" letter-spacing="-0.3" fill="#1f2328">4</text>
+  <text x="325.3333333333333" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#59636e">live games served</text>
+  <rect x="586.6666666666666" y="112" width="261.3333333333333" height="62" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="602.6666666666666" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="650" letter-spacing="-0.3" fill="#1f2328">~39%</text>
+  <text x="602.6666666666666" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#59636e">below Helpshift's pricing</text>
+  <rect x="32" y="196" width="68" height="26" rx="13" fill="none" stroke="#d0d7de"/><text x="66.0" y="213.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#59636e">NestJS</text>
+  <rect x="108" y="196" width="75" height="26" rx="13" fill="none" stroke="#d0d7de"/><text x="145.5" y="213.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#59636e">Next.js</text>
+  <rect x="191" y="196" width="98" height="26" rx="13" fill="none" stroke="#d0d7de"/><text x="240.0" y="213.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#59636e">PostgreSQL</text>
+  <rect x="297" y="196" width="60" height="26" rx="13" fill="none" stroke="#d0d7de"/><text x="327.0" y="213.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#59636e">Redis</text>
+  <rect x="365" y="196" width="68" height="26" rx="13" fill="none" stroke="#d0d7de"/><text x="399.0" y="213.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#59636e">BullMQ</text>
+  <rect x="441" y="196" width="68" height="26" rx="13" fill="none" stroke="#d0d7de"/><text x="475.0" y="213.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#59636e">Docker</text>
+</svg>
