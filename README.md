@@ -1,38 +1,75 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
+  <img src="banner-light.svg" alt="Muhammad Danish, Software Engineer | Backend Systems and Applied AI. A line diagram shows a client calling an API backed by Redis and PostgreSQL, with a real-time return path." width="100%">
+</picture>
 
-![logo](https://github.com/LegendDanish/LegendDanish/blob/main/CoverImage.png)
-<h1 align="center">Hi 👋, I'm Muhammad Danish</h1>
-<h3 align="center">A passionate Artifical Intelligence Engineer</h3>
-<div style="display: flex;
-  justify-content: space-between;">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&lines=Hi+👋,+did+you+want+to+know+about+me❓.;Let's+Learn+about+AI+and+Explore+the+World⌨.">
-</div>
-<img align="right" alt="Analyzing" width="300" src="https://github.com/LegendDanish/LegendDanish/blob/main/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f313138373833362f73637265656e73686f74732f363533393432392f70726f6772616d65722e676966.gif">
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=legenddanish&label=Profile%20views&color=0e75b6&style=flat" alt="legenddanish" /> </p>
-# 💫 About Me:
-🌱 I am currently working in Nest.js, Dockerization<br>🐍 Ask me about: Data Structures & Algorithms (DSA), Object-Oriented Programming (OOP), Back-End Development<br>💻 Languages: C++, C#, Python, JavaScript (MERN Stack)<br>🛠 Frameworks & Tools: .NET, Nest.js, DevOps practices, Dockerization<br>🚀 Experienced in: Full-Stack Development, Mobile App Development (Flutter), Desktop App Development<br>🔍 Exploring: Cloud deployment strategies and microservices, Dokerization, Nestjs<br>💬 Open to discussing: Scalable software architectures, RESTful APIs, and database management<br>🤖 Interested in: Generative AI applications in software development
+I build backend systems that people rely on every day: real-time messaging, access control, automation workflows and AI features, deployed and running in production. About 16 months of professional experience, most recently as an Associate Software Engineer at Mindstorm Studios. BS Computer Science, UET Lahore.
 
+Open to backend and applied-AI engineering roles.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/muhammad-danish-54718a238) 
+## Selected work
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Codeberg](https://img.shields.io/badge/Codeberg-2185D0?style=for-the-badge&logo=Codeberg&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Gulp](https://img.shields.io/badge/GULP-%23CF4647.svg?style=for-the-badge&logo=gulp&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=MughalDanish&theme=neon&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=MughalDanish&theme=neon&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=MughalDanish&theme=neon&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+### Helio: customer support platform
+An in-house support platform built to replace a third-party helpdesk across the studio's games, so support teams work in a tool shaped around their own workflow.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=MughalDanish&theme=neon&no-frame=false&no-bg=true&margin-w=4)
+- NestJS backend with 220+ REST endpoints, plus real-time messaging over WebSockets and server-sent events.
+- Role-based access control with CASL; Redis-backed features; PostgreSQL for storage.
+- Automated ticket handling and resolution workflows, AI-assisted support replies, Slack and email integrations, HMAC-authenticated help-center embedding.
+- Docker on AWS EC2 behind Nginx, shipped through CI/CD.
+- In use across six workspaces with 10–15 agents each, handling roughly 1,000 tickets at peak releases.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=MughalDanish&limit=5&theme=blueberry&combine_all_yearly_contributions=true)
+`NestJS` `PostgreSQL` `Redis` `WebSockets` `AWS` `Docker`
 
----
-[![](https://visitcount.itsvg.in/api?id=MughalDanish&icon=0&color=0)](https://visitcount.itsvg.in)
+*Proprietary work; no public repository.*
 
-  ## 💰 You can help me by Donating
-  [![Ko-Fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/muhammaddanishdev) 
+### ProGolf CMS: game configuration management
+A backend-driven CMS for managing and publishing live game configuration, designed so a bad change is caught before it ships and can be traced afterwards.
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- Versioned configuration with publishing workflows and full history.
+- Schema validation on every change (Zod), with role-based permissions on who can edit and publish.
+- A/B testing support and AI-assisted configuration review.
+- Integrated with the game backend infrastructure.
+
+`NestJS` `TypeScript` `PostgreSQL` `Drizzle ORM`
+
+*Proprietary work; no public repository.*
+
+### Canvas AI: website builder
+A no-code platform that generates multi-page websites from a conversation, with live editing, Next.js code export and deployment. **Winner, ITECH 2025** (about 100 projects exhibited).
+
+`Next.js` `TypeScript` `PostgreSQL` `LLMs` · [Live demo](https://asrar-iota.vercel.app/)
+
+## Currently building
+
+### Invoice Exception Desk
+Invoice processing that catches mistakes before they reach the ledger. Built and tested on synthetic invoices; not deployed and not production software.
+
+**Working today**
+- Upload and deduplication, extraction (mock adapter by default, optional Gemini adapter), and deterministic rule checks.
+- Human review: correct, revalidate, approve or reject, with an audit trail. Nothing posts automatically.
+- Transactional ledger posting, a Next.js review dashboard, and an n8n intake workflow.
+
+**Not yet done**
+- Live-model extraction accuracy is unmeasured.
+- Slack, Gmail and Telegram notifications are built but not verified against live accounts.
+- No public deployment.
+
+`FastAPI` `PostgreSQL` `Next.js` `n8n` · *Repository is private for now.*
+
+## Core stack
+
+- **Languages:** TypeScript, JavaScript, Python
+- **Backend:** Node.js, NestJS, FastAPI, REST, WebSockets, Server-Sent Events
+- **Data:** PostgreSQL, Redis, Drizzle ORM
+- **Frontend:** Next.js, React
+- **Infrastructure:** AWS (EC2, S3), Docker, Nginx, Git, CI/CD
+- **Applied AI:** LLM integrations, AI-assisted business workflows, n8n
+
+## Interests
+
+Backend architecture, system design, distributed and event-driven systems, real-time infrastructure, database performance, cloud infrastructure, and applied AI that keeps a human in the loop.
+
+## Contact
+
+[LinkedIn](https://linkedin.com/in/muhammad-danish-54718a238)
