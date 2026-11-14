@@ -10,61 +10,77 @@ Open to backend and applied-AI engineering roles.
 
 ## Selected work
 
-### Helio: customer support platform
-An in-house support platform built to replace a third-party helpdesk across the studio's games, so support teams work in a tool shaped around their own workflow.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="card-helio-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="card-helio-light.svg">
+  <img src="card-helio-light.svg" alt="Helio, a proprietary production support platform. 220+ REST endpoints, six workspaces, about 1,000 tickets at peak releases. NestJS, PostgreSQL, Redis, WebSockets, AWS, Docker." width="100%">
+</picture>
 
-- NestJS backend with 220+ REST endpoints, plus real-time messaging over WebSockets and server-sent events.
-- Role-based access control with CASL; Redis-backed features; PostgreSQL for storage.
+<details>
+<summary>What I engineered</summary>
+
+- Real-time messaging over WebSockets and server-sent events, with role-based access control (CASL) and Redis-backed features.
 - Automated ticket handling and resolution workflows, AI-assisted support replies, Slack and email integrations, HMAC-authenticated help-center embedding.
-- Docker on AWS EC2 behind Nginx, shipped through CI/CD.
-- In use across six workspaces with 10–15 agents each, handling roughly 1,000 tickets at peak releases.
+- Docker on AWS EC2 behind Nginx, shipped through CI/CD. Used by 10–15 support agents per workspace.
+- Proprietary work, so there is no public repository.
 
-`NestJS` `PostgreSQL` `Redis` `WebSockets` `AWS` `Docker`
+</details>
 
-*Proprietary work; no public repository.*
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="card-progolf-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="card-progolf-light.svg">
+  <img src="card-progolf-light.svg" alt="ProGolf CMS, a proprietary configuration management backend with versioned publishing, validation and role-based permissions. NestJS, TypeScript, PostgreSQL, Drizzle ORM." width="100%">
+</picture>
 
-### ProGolf CMS: game configuration management
-A backend-driven CMS for managing and publishing live game configuration, designed so a bad change is caught before it ships and can be traced afterwards.
+<details>
+<summary>What I engineered</summary>
 
-- Versioned configuration with publishing workflows and full history.
-- Schema validation on every change (Zod), with role-based permissions on who can edit and publish.
-- A/B testing support and AI-assisted configuration review.
-- Integrated with the game backend infrastructure.
+- Configuration versioning with publishing workflows and a full change history, so a bad change can be traced and rolled back.
+- Zod validation on every change before it can be published, and role-based permissions over who can edit and publish.
+- A/B testing support, AI-assisted configuration review, and integration with the game backend infrastructure.
+- Proprietary work, so there is no public repository.
 
-`NestJS` `TypeScript` `PostgreSQL` `Drizzle ORM`
+</details>
 
-*Proprietary work; no public repository.*
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="card-canvas-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="card-canvas-light.svg">
+  <img src="card-canvas-light.svg" alt="Canvas AI, an AI website builder and ITECH 2025 winner among about 100 projects. Next.js, TypeScript, PostgreSQL, large language models." width="100%">
+</picture>
 
-### Canvas AI: website builder
-A no-code platform that generates multi-page websites from a conversation, with live editing, Next.js code export and deployment. **Winner, ITECH 2025** (about 100 projects exhibited).
-
-`Next.js` `TypeScript` `PostgreSQL` `LLMs` · [Live demo](https://asrar-iota.vercel.app/)
+Conversational generation, live editing, multi-page sites and personalised generation workflows. [Live demo](https://asrar-iota.vercel.app/)
 
 ## Currently building
 
-### Invoice Exception Desk
-Invoice processing that catches mistakes before they reach the ledger. Built and tested on synthetic invoices; not deployed and not production software.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="card-invoice-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="card-invoice-light.svg">
+  <img src="card-invoice-light.svg" alt="Invoice Exception Desk, work in progress. Human review before posting, audit history, built on synthetic data and not deployed. FastAPI, PostgreSQL, Next.js, n8n." width="100%">
+</picture>
+
+Built and tested on synthetic invoices; not production software. The repository is private for now.
+
+<details>
+<summary>Working today and not yet done</summary>
 
 **Working today**
 - Upload and deduplication, extraction (mock adapter by default, optional Gemini adapter), and deterministic rule checks.
-- Human review: correct, revalidate, approve or reject, with an audit trail. Nothing posts automatically.
-- Transactional ledger posting, a Next.js review dashboard, and an n8n intake workflow.
+- Review flow: correct, revalidate, approve or reject, with an audit trail. Transactional ledger posting, a Next.js dashboard, and an n8n intake workflow.
 
 **Not yet done**
 - Live-model extraction accuracy is unmeasured.
 - Slack, Gmail and Telegram notifications are built but not verified against live accounts.
 - No public deployment.
 
-`FastAPI` `PostgreSQL` `Next.js` `n8n` · *Repository is private for now.*
+</details>
 
 ## Core stack
 
-- **Languages:** TypeScript, JavaScript, Python
-- **Backend:** Node.js, NestJS, FastAPI, REST, WebSockets, Server-Sent Events
-- **Data:** PostgreSQL, Redis, Drizzle ORM
-- **Frontend:** Next.js, React
-- **Infrastructure:** AWS (EC2, S3), Docker, Nginx, Git, CI/CD
-- **Applied AI:** LLM integrations, AI-assisted business workflows, n8n
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="stack-light.svg">
+  <img src="stack-light.svg" alt="Core stack. Languages: TypeScript, JavaScript, Python. Backend: Node.js, NestJS, FastAPI, REST, WebSockets, Server-Sent Events. Data: PostgreSQL, Redis, Drizzle ORM. Frontend: Next.js, React. Infrastructure: AWS EC2 and S3, Docker, Nginx, Git, CI/CD. Applied AI: LLM integrations, AI-assisted workflows, n8n." width="100%">
+</picture>
 
 ## Interests
 
