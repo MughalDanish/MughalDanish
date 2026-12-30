@@ -20,13 +20,13 @@ My work at Mindstorm Studios is private, so those cards open case studies. The i
 
 ## What I work with
 
-| | |
-|---|---|
-| **Backend** | Node.js, NestJS, TypeScript, FastAPI, REST APIs, WebSockets, BullMQ, Nakama |
-| **Data** | PostgreSQL, Redis, Drizzle ORM |
-| **Frontend** | React, Next.js, TanStack Query, Tailwind CSS |
-| **Applied AI** | LLM integration, tool-calling agents, RAG, LangGraph, MCP, n8n |
-| **Shipping** | Docker, AWS (EC2, S3), Nginx, GitHub Actions, k6 load tests |
+<table>
+<tr><td><b>Backend</b></td><td>Node.js, NestJS, TypeScript, FastAPI, REST APIs, WebSockets, BullMQ, Nakama</td></tr>
+<tr><td><b>Data</b></td><td>PostgreSQL, Redis, Drizzle ORM</td></tr>
+<tr><td><b>Frontend</b></td><td>React, Next.js, TanStack Query, Tailwind CSS</td></tr>
+<tr><td><b>Applied AI</b></td><td>LLM integration, tool-calling agents, RAG, LangGraph, MCP, n8n</td></tr>
+<tr><td><b>Shipping</b></td><td>Docker, AWS (EC2, S3), Nginx, GitHub Actions, k6 load tests</td></tr>
+</table>
 
 ## Also
 
